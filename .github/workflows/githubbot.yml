@@ -14,6 +14,6 @@ jobs:
     timeout-minutes: 5
     steps:
       # Trusted published v1 revision. Never check out the untrusted PR head.
-      - uses: Arbeit2025/githubbot@8b4d5239e6d710fa7d92be5b8ecab7a04e03c372 # v1
+      - uses: Arbeit2025/githubbot@eaa9548aff7a836273bc14d6fd468ca7a171eb9d # v1.2.0
         with:
           apply: "true"
