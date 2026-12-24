@@ -2,7 +2,7 @@ name: githubbot triage
 on:
   issues:
     types: [opened]
-  pull_request_target:
+  pull_request:
     types: [opened, reopened, synchronize]
 permissions:
   contents: read
@@ -10,6 +10,8 @@ permissions:
   pull-requests: write
 jobs:
   triage:
+    # Fork and Dependabot PR tokens are read-only; keep the default security policy.
+    if: github.event_name == 'issues' || (github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login != 'dependabot[bot]')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
