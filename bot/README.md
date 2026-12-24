@@ -7,4 +7,4 @@ python -m bot.triage --kind issue --title "配色の不具合" --body "仕様の
 python -m bot.triage --kind pr --title "ドキュメント追加" --files README.md,test_githubbot.py --lines 80
 ```
 
-JSONで推奨ラベルとその理由を返す。実リポジトリへの適用は所有者または承認された担当者が行う。Actionsの月間利用枠を消費しないローカル運用。監視・自動マージ・自動クローズは有効化していない。ラベル一覧は .github/labels.json。将来明示的にActionsを導入する場合は.github/labeler.ymlを活用できる。
+JSONで推奨ラベルと理由を返すローカルCLIに加えて、公開リポジトリでは `.github/workflows/githubbot.yml` が公式githubbot Action v1（コミット固定）を起動し、Issue・PRのラベルを自動付与します。23標準ラベルは `.github/labels.json` を参照。PRの分類ではPR側コードを実行しません。CIで単体テストを実行し、DependabotはActionsの更新提案だけを行います。自動マージ・自動クローズは無効です。

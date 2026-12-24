@@ -1,0 +1,19 @@
+name: githubbot triage
+on:
+  issues:
+    types: [opened]
+  pull_request_target:
+    types: [opened, reopened, synchronize]
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+jobs:
+  triage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # Trusted published v1 revision. Never check out the untrusted PR head.
+      - uses: Arbeit2025/githubbot@8b4d5239e6d710fa7d92be5b8ecab7a04e03c372 # v1
+        with:
+          apply: "true"

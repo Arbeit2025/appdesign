@@ -15,7 +15,7 @@ CLIは仕様を作るツールであり、アプリの画面を単独で自動�
 
 ## クイックスタート
 
-GitHubの閲覧権限がある状態でリポジトリを取得してください。公開後は公開範囲および利用許諾に従って利用できます。
+GitHubから取得し、MITライセンスの条件に従って利用できます。
 
 ```bash
 git clone https://github.com/Arbeit2025/appdesign.git
@@ -45,7 +45,7 @@ python -m unittest -v
 
 - [開発ルール](AGENTS.md) / [変更手順](CONTRIBUTING.md) / [セキュリティ](SECURITY.md)
 - [更新履歴](CHANGELOG.md) / [開発記録](DEVELOPMENT.md)
-- [githubbot](bot/README.md)：Issue・PRのラベル分類をローカル実行
+- [githubbot](https://github.com/Arbeit2025/githubbot)：Issue・PRを自動分類。ローカル確認方法は [bot/README.md](bot/README.md)
 - [標準ラベル定義](.github/labels.json) / Issue・PRテンプレート
 
 ## 参照と権利
