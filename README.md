@@ -25,3 +25,10 @@ python -m unittest -v
 - [公式仕様利用ガイド](https://stringers.io/en/guides/design-md-claude-code-cursor/)
 
 appdesign のパレット、レイアウト方針、文章は独自案です。参考リンクは公式リポジトリに掲載されるスタイル名から選びました。外部スタイルを完全に取り込んだものではありません。外部の画像、フォント、コードを持ち込む場合は個別の利用条件を確認してください。元の個人スキルは別途登録済みで、本リポジトリのスキルファイルはそのコピーです。
+
+## リポジトリ運用
+
+- [開発ルール](AGENTS.md) / [変更手順](CONTRIBUTING.md) / [セキュリティ](SECURITY.md)
+- [更新履歴](CHANGELOG.md) / [開発記録](DEVELOPMENT.md)
+- [githubbot](bot/README.md)：Issue/PRのラベル分類をローカル実行（Actionsの自動実行なし）。
+- [標準ラベル定義](.github/labels.json) / Issue・PRのテンプレート
