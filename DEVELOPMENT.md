@@ -21,3 +21,5 @@
 # 2026-12-25 公開とgithubbot自動運用
 - 公開版に公式githubbot Action、CI、Actions用Dependabotを追加。既存機能と23ラベルを保持。
 - PR向けラベル付与は対象PRのコードを実行せず、CIは読み取り権限に限定。自動マージ、自動クローズは行わない。
+
+- 公開リポジトリで `pull_request_target` が既定で制限されることを初回起動で確認。GitHubの安全設定は変更せず、公式Actionの `pull_request` イベントと同一リポジトリ限定のラベル付与に修正。
