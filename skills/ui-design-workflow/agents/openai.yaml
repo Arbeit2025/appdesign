@@ -2,8 +2,6 @@ interface:
   display_name: アプリUIデザインワークフロー
   short_description: Stringersのデザイン候補を比較して仕様化し、各開発プロジェクトに適用する
   default_prompt: $ui-design-workflow を使って、このアプリのUIデザイン候補を比較し、選んだ案を実装して。
-  icon_small: assets/icon.svg
-  icon_large: assets/icon.svg
 policy:
   products:
   - chatgpt

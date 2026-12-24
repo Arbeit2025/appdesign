@@ -23,7 +23,7 @@ class TestDesign(unittest.TestCase):
         self.assertEqual(contrast("#123456","#123456"),1)
         with self.assertRaises(ValueError): contrast("red","#000000")
     def test_brief(self):
-        b=Brief.parse({"name":"Plotbox","category":"創作・読書","platform":"iOS / SwiftUI","purpose":"創作","requirements":"既存機能保持"})
+        b=Brief.parse({"name":"StoryPlanner","category":"創作・読書","platform":"iOS / SwiftUI","purpose":"創作","requirements":"既存機能保持"})
         d=design_spec(b,"violet")
         self.assertIn("既存機能保持",d)
         self.assertIn("44pt",d)
