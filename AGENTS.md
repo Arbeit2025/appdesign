@@ -3,5 +3,5 @@
 - Keep appdesign_core.py dependency-free; run python -m unittest -v before and after making changes.
 - When publishing a new core version, update VERSION and test dependent projects separately. Do not change other app repositories without a request.
 
-- Use issue/PR templates and the local githubbot classifier; do not enable paid or automatic Actions without approval.
+- Use issue/PR templates, githubbot triage, and CI. Do not enable paid runners, automatic merges, or automatic closure without explicit approval.
 - Record verified results in DEVELOPMENT.md or CHANGELOG.md. Keep secrets and private app data out of commits.

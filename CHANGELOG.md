@@ -1,5 +1,9 @@
 # 更新履歴
 
+## 2026-12-25 公開・githubbot自動運用
+- githubbot公式Action v1を固定リビジョンで導入し、Issue・PRのラベルを自動付与。
+- Python CIとActions用Dependabotを追加。自動マージ、自動クローズは有効にしない。
+
 ## 2026-12-25 ライセンス整備
 - appdesign本体のMITライセンスを追加し、READMEに適用範囲を記載。
 - 同梱githubbotのライセンス表記を維持。
