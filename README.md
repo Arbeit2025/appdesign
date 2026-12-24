@@ -1,7 +1,5 @@
 # appdesign
 
-[![CI](https://github.com/Arbeit2025/appdesign/actions/workflows/ci.yml/badge.svg)](https://github.com/Arbeit2025/appdesign/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/github/license/Arbeit2025/appdesign)](LICENSE)
-
 Web・モバイルアプリのUI/UXを設計するための共通デザインツールです。プロジェクトに合ったデザイン候補を比較し、配色・レイアウト・アクセシビリティを含む仕様書（DESIGN.md）と開発AI向けの依頼文を作成できます。
 
 ## 特徴
